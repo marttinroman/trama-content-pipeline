@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "milestone": "pilot-content-suite",
+  "updated_at": "2026-12-30T23:13:35Z",
+  "packages": [
+    {
+      "id": "ed-01",
+      "title": "Plantillas editoriales, esquema blog-data.js y validador 0 tokens",
+      "change_id": "pilot-content-suite",
+      "status": "done",
+      "tier": "critical",
+      "role": "coder-contracts",
+      "depends_on": [],
+      "owns_paths": [
+        "templates/**",
+        "scripts/validate-draft.ts",
+        "scripts/verify.sh"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "ed-02",
+      "title": "Investigación verificada (TTS 10-30 min + TRAMA) y dossier",
+      "change_id": "pilot-content-suite",
+      "status": "done",
+      "tier": "standard",
+      "role": "researcher",
+      "depends_on": [
+        "ed-01"
+      ],
+      "owns_paths": [
+        "researcher/**",
+        "drafts/pilot-content-suite/dossier.md"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "ed-03",
+      "title": "Artículo ES/EN, manifest.json (blog-data.js) y post LinkedIn",
+      "change_id": "pilot-content-suite",
+      "status": "done",
+      "tier": "standard",
+      "role": "writer-text",
+      "depends_on": [
+        "ed-02"
+      ],
+      "owns_paths": [
+        "drafts/pilot-content-suite/article.en.md",
+        "drafts/pilot-content-suite/article.es.md",
+        "drafts/pilot-content-suite/manifest.json",
+        "drafts/pilot-content-suite/linkedin.md"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "ed-04",
+      "title": "Guion YouTube 10-30 min + briefs TRAMA Flujo y 3D Explicativo",
+      "change_id": "pilot-content-suite",
+      "status": "done",
+      "tier": "fast",
+      "role": "writer-video",
+      "depends_on": [
+        "ed-02"
+      ],
+      "owns_paths": [
+        "drafts/pilot-content-suite/youtube-script.md",
+        "drafts/pilot-content-suite/trama-brief-flujo.md",
+        "drafts/pilot-content-suite/trama-brief-3d.md",
+        "drafts/pilot-content-suite/trama-eval.md"
+      ],
+      "attempts": 1
+    },
+    {
+      "id": "ed-05",
+      "title": "Verify nivel 5, LLM Wiki, memoria ICM y repo público seguro",
+      "change_id": "pilot-content-suite",
+      "status": "done",
+      "tier": "fast",
+      "role": "reviewer-wiki",
+      "depends_on": [
+        "ed-03",
+        "ed-04"
+      ],
+      "owns_paths": [
+        "wiki/**",
+        ".context/memory.md"
+      ],
+      "attempts": 1
+    }
+  ],
+  "auto_decisions": []
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "pilot-content-suite",
+  "date": "2026-12-30",
+  "category": "ai-engineering",
+  "tags": ["AI Agents", "Content Engineering", "TTS", "Automation"],
+  "readTime": "3 min",
+  "media": {
+    "en": {
+      "type": "image",
+      "src": "../docs/img/blog/pilot-content-suite-en.webp",
+      "alt": {
+        "en": "Diagram of a multi-channel content pipeline powered by one verified dossier",
+        "es": "Diagrama de un pipeline de contenido multicanal impulsado por un solo dossier verificado"
+      },
+      "caption": {
+        "en": "One verified dossier branching into blog, LinkedIn, long-form YouTube, and TRAMA Studio briefs.",
+        "es": "Un solo dossier verificado derivando hacia blog, LinkedIn, YouTube largo y briefs de TRAMA Studio."
+      }
+    },
+    "es": {
+      "type": "image",
+      "src": "../docs/img/blog/pilot-content-suite-es.webp",
+      "alt": {
+        "en": "Diagram of a multi-channel content pipeline powered by one verified dossier",
+        "es": "Diagrama de un pipeline de contenido multicanal impulsado por un solo dossier verificado"
+      },
+      "caption": {
+        "en": "One verified dossier branching into blog, LinkedIn, long-form YouTube, and TRAMA Studio briefs.",
+        "es": "Un solo dossier verificado derivando hacia blog, LinkedIn, YouTube largo y briefs de TRAMA Studio."
+      }
+    }
+  },
+  "title": {
+    "en": "One Verified Dossier, Five Channels: How to Run a Low-Cost Technical Blog & 30-Minute YouTube Pipeline",
+    "es": "Un Solo Dossier Verificado, Cinco Canales: Cómo Operar un Pipeline Técnico de Blog y YouTube de 30 Minutos a Bajo Costo"
+  },
+  "summary": {
+    "en": "Turn verified research into bilingual blog posts, LinkedIn takeaways, modular 10–30 min YouTube scripts, and dual TRAMA Studio briefs with 0-token validation.",
+    "es": "Convierte investigación verificada en artículos bilingües, posts de LinkedIn, guiones modulares de 10–30 min para YouTube y briefs para TRAMA Studio con validación de 0 tokens."
+  },
+  "body": {
+    "en": "Treating technical content like software lets one verified dossier feed your blog, LinkedIn, and 10–30 min YouTube explainers using local-first TTS ($0 marginal with Kokoro/Piper) and ~$0.28–$0.42 optional cloud voiceovers.",
+    "es": "Tratar el contenido técnico como software permite que un solo dossier alimente tu blog, LinkedIn y videos de 10–30 min en YouTube usando TTS local ($0 marginal con Kokoro/Piper) y ~$0.28–$0.42 opcionales en la nube."
+  }
+}

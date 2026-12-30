@@ -1,0 +1,32 @@
+{
+  "max_parallel": 6,
+  "max_heavy_tests": 2,
+  "max_attempts": 3,
+  "tren": {
+    "n": 5,
+    "hours": 3
+  },
+  "revision_espera_max_h": 6,
+  "ram_min_mb": 1536,
+  "por_worker_mb": 700,
+  "disco_min_gb": 15,
+  "limpieza_gb": 20,
+  "protected_paths": [
+    ".env",
+    ".env.*",
+    "**/*.env",
+    "migrations/**",
+    "firestore.rules",
+    "storage.rules",
+    ".github/workflows/**",
+    "docker-compose*.yml"
+  ],
+  "routing": {
+    "local_provider": "ollama",
+    "local_model_fast": "qwen3.5:9b",
+    "local_model_standard": "qwen3.5:9b",
+    "cloud_provider": "agy",
+    "cloud_model_fast": "hydrogen",
+    "cloud_model_critical": "neon"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+drafts/*/assets/raw/
+drafts/*/assets/final/
+*.log
+*.tmp
+.DS_Store
